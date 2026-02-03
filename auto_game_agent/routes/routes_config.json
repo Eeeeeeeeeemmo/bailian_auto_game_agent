@@ -1,0 +1,135 @@
+{
+  "circle_route": {
+    "description": "八个方向的弧度参考路线",
+    "waypoints": [
+      {
+        "turn_point_name": "right",
+        "move_direction": 0.0,
+        "move_time": 2.0,
+        "delay": 1.0,
+        "description": "向右移动，弧度：0.0"
+      },
+      {
+        "turn_point_name": "up_right",
+        "move_direction": 0.5,
+        "move_time": 2.0,
+        "delay": 1.0,
+        "description": "右上移动，弧度：0.7854 (π/4)"
+      },
+      {
+        "turn_point_name": "up",
+        "move_direction": 1.5708,
+        "move_time": 2.0,
+        "delay": 1.0,
+        "description": "向上移动，弧度：-1.5708 (-π/2)"
+      },
+      {
+        "turn_point_name": "up_left",
+        "move_direction": 2.5,
+        "move_time": 2.0,
+        "delay": 1.0,
+        "description": "左上移动，弧度：2.3562 (3π/4)"
+      },
+      {
+        "turn_point_name": "left",
+        "move_direction": 3.1416,
+        "move_time": 2.0,
+        "delay": 1.0,
+        "description": "向左移动，弧度：3.1416 (π) 或 -3.1416 (-π)"
+      },
+      {
+        "turn_point_name": "down_left",
+        "move_direction": -2.5,
+        "move_time": 2.0,
+        "delay": 1.0,
+        "description": "左下移动，弧度：-2.3562 (-3π/4)"
+      },
+      {
+        "turn_point_name": "down",
+        "move_direction": 1.5708,
+        "move_time": 2.0,
+        "delay": 1.0,
+        "description": "向下移动，弧度：1.5708 (π/2)"
+      },
+      {
+        "turn_point_name": "down_right",
+        "move_direction": -0.5,
+        "move_time": 2.0,
+        "delay": 1.0,
+        "description": "右下移动，弧度：-0.7854 (-π/4)"
+      }
+    ],
+    "loop": true,
+    "speed_profile": "normal"
+  },
+  "war_god_tomb_route": {
+    "description": "战神陵刷怪路线",
+    "waypoints": [
+      {
+        "turn_point_name": "down_left",
+        "move_direction": -2.5,
+        "move_time": 2.0,
+        "delay": 0.5,
+        "description": "左下移动，弧度：-2.3562 (-3π/4)"
+      },
+      {
+        "turn_point_name": "down_left",
+        "move_direction": -2.1,
+        "move_time": 5.0,
+        "delay": 0.1,
+        "description": "左下移动，弧度：-2.3562 (-3π/4)"
+      },
+      {
+        "turn_point_name": "up_left",
+        "move_direction": 2.8,
+        "move_time": 2.0,
+        "delay": 0.1,
+        "description": "左上移动，弧度：2.3562 (3π/4)"
+      },
+      {
+        "turn_point_name": "up_left",
+        "move_direction": 2.8,
+        "move_time": 3.0,
+        "delay": 0.1,
+        "description": "左上移动，弧度：2.3562 (3π/4)"
+      },
+      {
+        "turn_point_name": "up_left",
+        "move_direction": 0.8,
+        "move_time": 5.0,
+        "delay": 0.1,
+        "description": "右上移动，弧度：0.7854 (π/4)"
+      }
+    ],
+    "loop": false,
+    "speed_profile": "normal"
+  },
+  "blackstone_route": {
+    "description": "黑石堡垒路线",
+    "waypoints": [
+      {
+        "turn_point_name": "down_left",
+        "move_direction": -2.18,
+        "move_time": 4.0,
+        "delay": 1.0,
+        "description": "左下移动，弧度：-2.3562 (-3π/4)"
+      },
+      {
+        "turn_point_name": "down_left",
+        "move_direction": -2.2,
+        "move_time": 1.5,
+        "delay": 1.0,
+        "description": "左下移动，弧度：-2.3562 (-3π/4)"
+      },
+      {
+        "turn_point_name": "up_left",
+        "move_direction": 2.35,
+        "move_time": 2,
+        "delay": 1.0,
+        "description": "左上移动，弧度：2.3562 (3π/4)"
+      }
+    ],
+    "loop": false,
+    "speed_profile": "normal"
+  }
+}

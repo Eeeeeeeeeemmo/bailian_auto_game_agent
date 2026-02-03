@@ -1,0 +1,6 @@
+pywin32==305
+numpy==1.19.5
+opencv-python==4.5.5.64
+pillow==8.4.0
+keyboard==0.13.5
+pytesseract==0.3.8

@@ -1,0 +1,159 @@
+{
+    "ui_elements": {
+        "map_icon": {
+            "coords": [292, 445],
+            "description": "地图图标相对坐标"
+        },
+        "close_map_button": {
+            "coords": [54, 666],
+            "description": "关闭地图按钮相对坐标（模板匹配自动检测）",
+            "template_path": "templates/close_map.png",
+            "threshold": 0.8
+        },
+        "back_home": {
+            "coords": [292, 500],
+            "description": "回城"
+        },
+        "back_home_confirm": {
+            "coords": [207, 336],
+            "description": "回城确认"
+        },
+        "teleport_altar": {
+            "coords": [180, 235],
+            "description": "传送阵相对坐标"
+        },
+        "move_tray_center": {
+            "coords": [159, 445],
+            "description": "移动托盘中心坐标"
+        }
+    },
+    "timing": {
+        "short_delay": 0.5,
+        "open_map_delay": 1.0,
+        "travel_delay": 10.0,
+        "map_display_duration": 2.0
+    },
+    "template_matching": {
+        "default_threshold": 0.7,
+        "methods": ["TM_CCOEFF_NORMED", "TM_CCORR_NORMED", "TM_SQDIFF_NORMED"]
+    },
+    "game_map": {
+        "hero_continent": {
+            "name": "英雄大陆",
+            "description": "游戏的主要起始区域",
+            "map_selection_coords": [101, 470],
+            "map_selection_description": "地图选择界面中英雄大陆的点击坐标",
+            "maps": {
+                "starting_village": {
+                    "name": "起始村庄",
+                    "description": "玩家出生的地方",
+                    "teleport_points": {
+                        "village_entrance": {
+                            "name": "村庄入口",
+                            "coords": null,
+                            "description": "村庄的主要入口传送点"
+                        },
+                        "adventure_guild": {
+                            "name": "冒险公会",
+                            "coords": null,
+                            "description": "接取任务的地方"
+                        },
+                        "forest_path": {
+                            "name": "森林小径",
+                            "coords": null,
+                            "description": "通往森林的传送点"
+                        }
+                    }
+                },
+                "blackstone_keep": {
+                    "name": "黑石堡垒",
+                    "description": "英雄大陆上的重要据点",
+                    "map_selection_coords": [83, 389],
+                    "teleport_points": {
+                        "hallway": {
+                            "name": "大厅楼道",
+                            "coords": [197, 210],
+                            "description": "黑石堡垒内部的大厅楼道传送点"
+                        }
+                    }
+                }
+            }
+        },
+        "endless_abyss": {
+            "name": "无尽深渊",
+            "description": "充满危险的地下区域",
+            "map_selection_coords": [166, 470],
+            "map_selection_description": "地图选择界面中无尽深渊的点击坐标",
+            "maps": {
+                "abyss_entrance": {
+                    "name": "深渊入口",
+                    "description": "进入无尽深渊的入口",
+                    "map_selection_coords": [83, 216],
+                    "teleport_points": {
+                        "abyss_gate": {
+                            "name": "深渊之门",
+                            "coords": null,
+                            "description": "通往深渊的大门"
+                        },
+                        "shadow_lands": {
+                            "name": "阴影之地",
+                            "coords": null,
+                            "description": "充满阴影生物的区域"
+                        }
+                    }
+                },
+                "molten_realm": {
+                    "name": "熔火之境",
+                    "description": "充满熔岩和火焰的危险区域",
+                    "map_selection_coords": [83, 216],
+                    "map_selection_description": "地图选择界面中熔火之境的点击坐标",
+                    "teleport_points": {
+                        "war_god_tomb": {
+                            "name": "战神陵",
+                            "coords": [204, 372],
+                            "description": "熔火之境内的战神陵传送点"
+                        }
+                    }
+                }
+            }
+        },
+        "underworld": {
+            "name": "地心世界",
+            "description": "地球内部的神秘世界",
+            "maps": {
+                "underworld_entrance": {
+                    "name": "地心入口",
+                    "description": "进入地心世界的入口",
+                    "teleport_points": {
+                        "lava_river": {
+                            "name": "熔岩河",
+                            "coords": null,
+                            "description": "流动的熔岩河流"
+                        },
+                        "crystal_core": {
+                            "name": "水晶核心",
+                            "coords": null,
+                            "description": "地心世界的能量核心"
+                        }
+                    }
+                },
+                "ancient_ruins": {
+                    "name": "远古废墟",
+                    "description": "地心世界的古老遗迹",
+                    "teleport_points": {
+                        "ruins_entrance": {
+                            "name": "废墟入口",
+                            "coords": null,
+                            "description": "远古废墟的入口"
+                        },
+                        "treasure_chamber": {
+                            "name": "宝藏室",
+                            "coords": null,
+                            "description": "存放宝藏的房间"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
